@@ -59,7 +59,7 @@ cryptography==50.0.2
     # via
     #   pyjwt
     #   trustme
-distlib==0.4.4
+distlib==0.4.5
     # via virtualenv
 docutils==0.21.2
     # via sphinx
